@@ -1,0 +1,12 @@
+{
+  "name": "demo-bertus",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest",
+    "start": "npx http-server . -p 3000 -c-1 --silent"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  }
+}

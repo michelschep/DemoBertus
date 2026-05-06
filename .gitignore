@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+# Wiggum pipeline (nooit committen)
+wiggum/results/
+wiggum/status.json
+wiggum/errors.log
+wiggum/demo-server.log
+wiggum/demo-server.pid
